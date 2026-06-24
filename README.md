@@ -619,6 +619,7 @@
 - [Gratisography](http://www.gratisography.com/)
 
 ## Humor, Zuera, Passar o Tempo
+- [crzy.site](https://crzy.site) - Growing collection of absolutely pointless single-page websites. Each one dumber than the last.
 
 \*[Theuselessweb](https://theuselessweb.com/)
 
